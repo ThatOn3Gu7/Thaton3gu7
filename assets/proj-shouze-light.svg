@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 232" width="490" height="232" role="img" aria-labelledby="t d">
+<title id="t">Shouze</title>
+<desc id="d">Shouze: Offline-first anime &amp; manga tracker for Android, with two-way AniList sync. Search, track and sync your library anywhere. Tech: Kotlin, Compose, Room, AniList.</desc>
+<defs>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0.353  0 0 0 0 0.235  0 0 0 0 0.118  1.5 0 0 0 -.62"/></filter>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.6"/></filter>
+<filter id="drop" x="-30%" y="-30%" width="170%" height="170%"><feGaussianBlur stdDeviation="7"/></filter>
+<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#251046"/><stop offset="1" stop-color="#8a4fd0"/></linearGradient><clipPath id="sleeveClip"><rect x="0" y="0" width="160" height="160" rx="6"/></clipPath>
+<radialGradient id="glow" cx="80" cy="100" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#C58BFF" stop-opacity="0.14"/><stop offset="1" stop-color="#C58BFF" stop-opacity="0"/></radialGradient><style>
+@keyframes hopA{0%,18%{transform:translateY(0)}22%,42%{transform:translateY(14px)}46%,66%{transform:translateY(28px)}70%,90%{transform:translateY(14px)}100%{transform:translateY(0)}}
+@keyframes hopB{0%,38%{opacity:0}46%,92%{opacity:1}100%{opacity:0}}
+@keyframes shake{0%,55%,100%{transform:rotate(0)}60%{transform:rotate(-9deg)}65%{transform:rotate(9deg)}70%{transform:rotate(-7deg)}75%{transform:rotate(6deg)}80%{transform:rotate(-3deg)}85%{transform:rotate(0)}}
+@keyframes beam{0%,55%,100%{opacity:.1}60%,82%{opacity:.9}}
+@keyframes load{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.75);opacity:0}}
+.pulse{animation:pulse 2.6s ease-out infinite}
+@keyframes grow{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
+.hopA{animation:hopA 9s steps(1,end) infinite;animation-timing-function:ease-in-out}.hopB{animation:hopB 9s ease-in-out infinite}
+.shake{animation:shake 4.6s ease-in-out infinite}.beam{animation:beam 4.6s ease-in-out infinite}
+.load{transform-box:fill-box;transform-origin:0 50%;animation:load 5s ease-in-out infinite}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow 3s ease-in-out var(--l,0s) infinite}</style>
+<clipPath id="cardClip"><rect width="490" height="232" rx="18"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.s{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif;font-style:italic}
+.sr{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif}
+.spin{animation:spin var(--d,40s) linear infinite}
+.spinr{animation:spin var(--d,40s) linear infinite reverse}
+.ping{animation:ping 2.8s ease-out infinite}
+.eq{transform-box:fill-box;transform-origin:50% 100%;animation:eq var(--d,1.2s) ease-in-out var(--l,0s) infinite alternate}
+.steam{animation:steam 5.5s ease-in-out var(--l,0s) infinite;opacity:0}
+.fade{animation:fadeUp 1.1s cubic-bezier(.2,.7,.2,1) var(--l,0s) both}
+.breathe{animation:breathe var(--d,6s) ease-in-out infinite alternate}
+.blink{animation:blink var(--d,3s) ease-in-out infinite}
+.drift{animation:drift var(--d,18s) ease-in-out infinite alternate}
+.sway{animation:sway var(--d,9s) ease-in-out infinite alternate}
+.float{animation:float var(--d,7s) ease-in-out var(--l,0s) infinite alternate}
+.dash{animation:dash var(--d,6s) linear infinite}
+.mote{animation:mote var(--d,14s) ease-in-out var(--l,0s) infinite;opacity:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes ping{0%{transform:scale(.5);opacity:.95}100%{transform:scale(3.4);opacity:0}}
+@keyframes eq{0%{transform:scaleY(.22)}100%{transform:scaleY(1)}}
+@keyframes steam{0%{transform:translateY(8px) scaleX(.9);opacity:0}25%{opacity:.55}100%{transform:translateY(-34px) scaleX(1.25);opacity:0}}
+@keyframes fadeUp{from{opacity:.28;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes breathe{from{opacity:.55}to{opacity:1}}
+@keyframes blink{0%,100%{opacity:1}46%{opacity:1}50%{opacity:.35}54%{opacity:1}72%{opacity:.7}76%{opacity:1}}
+@keyframes drift{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
+@keyframes sway{from{transform:rotate(-.7deg)}to{transform:rotate(.7deg)}}
+@keyframes float{from{transform:translateY(-3px)}to{transform:translateY(3px)}}
+@keyframes dash{to{stroke-dashoffset:-120}}
+@keyframes mote{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}80%{opacity:.5}100%{transform:translate(var(--dx,12px),-70px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.steam,.mote{opacity:.3!important}}
+</style>
+
+
+<g clip-path="url(#cardClip)">
+<rect width="490" height="232" fill="#ffffff"/><rect width="490" height="232" fill="url(#glow)"/>
+<g transform="translate(22 32) scale(.78)" ><rect x="4" y="10" width="160" height="160" rx="6" fill="rgba(60,35,10,0.35)" filter="url(#drop)"/><g clip-path="url(#sleeveClip)">
+<rect width="160" height="160" fill="url(#aBg)"/>
+<g class="spin" style="transform-origin:130px 30px;--d:6s"><path d="M130 18a12 12 0 1 1 -11 7.5" fill="none" stroke="#ece3cc" stroke-width="2.6" stroke-linecap="round"/><path d="M114 20l5 6l7 -4" fill="none" stroke="#ece3cc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(14 54)"><rect width="20" height="24" rx="3" fill="#ece3cc" opacity="0.85"/><rect x="28" y="3" width="70" height="5" rx="2.5" fill="#ece3cc" opacity=".8"/><rect x="28" y="14" width="104" height="5" rx="2.5" fill="rgba(0,0,0,.35)"/><rect class="load" style="animation-delay:0s" x="28" y="14" width="78" height="5" rx="2.5" fill="#f4d9ff"/></g><g transform="translate(14 84)"><rect width="20" height="24" rx="3" fill="#ece3cc" opacity="0.7"/><rect x="28" y="3" width="56" height="5" rx="2.5" fill="#ece3cc" opacity=".8"/><rect x="28" y="14" width="104" height="5" rx="2.5" fill="rgba(0,0,0,.35)"/><rect class="load" style="animation-delay:-1.3s" x="28" y="14" width="52" height="5" rx="2.5" fill="#f4d9ff"/></g><g transform="translate(14 114)"><rect width="20" height="24" rx="3" fill="#ece3cc" opacity="0.55"/><rect x="28" y="3" width="82" height="5" rx="2.5" fill="#ece3cc" opacity=".8"/><rect x="28" y="14" width="104" height="5" rx="2.5" fill="rgba(0,0,0,.35)"/><rect class="load" style="animation-delay:-2.6s" x="28" y="14" width="92" height="5" rx="2.5" fill="#f4d9ff"/></g><rect width="160" height="160" fill="none" stroke="rgba(255,255,255,.18)"/></g></g>
+<text x="170" y="52" font-size="12" letter-spacing="3" fill="#7b4fd6">SIDE B · 01</text>
+<text x="168" y="86" class="s" font-size="34" fill="#1f2328">Shouze</text>
+<text x="170" y="112" class="sr" font-size="14.5" fill="#59636e">Offline-first anime &amp; manga tracker</text><text x="170" y="132" class="sr" font-size="14.5" fill="#59636e">for Android, with two-way AniList</text><text x="170" y="152" class="sr" font-size="14.5" fill="#59636e">sync. Search, track and sync your</text><text x="170" y="172" class="sr" font-size="14.5" fill="#59636e">library anywhere.</text>
+<rect x="170" y="188" width="78" height="24" rx="12" fill="rgba(42,36,24,0.045)" stroke="#c7ced6"/><circle cx="184" cy="200" r="4" fill="#A97BFF"/><text x="195" y="204" font-size="12" fill="#59636e">Kotlin</text><rect x="255" y="188" width="73" height="24" rx="12" fill="rgba(42,36,24,0.045)" stroke="#c7ced6"/><text x="266" y="204" font-size="12" fill="#59636e">Compose</text><rect x="335" y="188" width="51" height="24" rx="12" fill="rgba(42,36,24,0.045)" stroke="#c7ced6"/><text x="346" y="204" font-size="12" fill="#59636e">Room</text><rect x="393" y="188" width="73" height="24" rx="12" fill="rgba(42,36,24,0.045)" stroke="#c7ced6"/><text x="404" y="204" font-size="12" fill="#59636e">AniList</text>
+
+<rect width="490" height="232" filter="url(#grain)" opacity="0.12"/>
+<rect x=".5" y=".5" width="489" height="231" rx="17.5" fill="none" stroke="#e4dac3"/>
+</g>
+</svg>
