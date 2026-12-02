@@ -88,11 +88,12 @@ Most of my projects focus on practical software for **Android, Termux, and Linux
   </picture>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Thaton3gu7&bg_color=0d1117&color=39ff14&line=00f3ff&point=bc13fe&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="GitHub contribution graph" />
-</p>
-
 ---
+
+<!-- Animated Waving Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bc13fe,25:00f3ff,50:39ff14,75:ff6b35,100:ff00ff&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=24&fontColor=ffffff&animation=fadeIn" alt="Animated footer" />
+</p>
 
 <p align="center">
   <b>Building, breaking, learning, and shipping.</b><br />
