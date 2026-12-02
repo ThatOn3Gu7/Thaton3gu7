@@ -70,12 +70,11 @@ Most of my projects focus on practical software for **Android, Termux, and Linux
 ## GitHub stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Thaton3gu7&show_icons=true&theme=radical&title_color=39ff14&icon_color=00f3ff&hide_border=true&bg_color=0d1117&count_private=false&include_all_commits=true&border_radius=12" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Thaton3gu7&layout=compact&theme=radical&title_color=39ff14&hide_border=true&bg_color=0d1117&langs_count=8&border_radius=12" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thaton3gu7&theme=radical&hide_border=true&background=0d1117&stroke=39ff14&ring=00f3ff&fire=bc13fe&currStreakNum=ffffff&sideNums=39ff14&currStreakLabel=00f3ff&sideLabels=ffffff&dates=8b949e" alt="GitHub contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/github-stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/github-stats-light.svg" />
+    <img alt="GitHub statistics visualized as a vinyl record: 1,464 contributions in the last year, contribution streaks, language-inspired grooves, and a tracklist of public repositories." src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/github-stats-dark.svg" width="100%" />
+  </picture>
 </p>
 
 ## Contribution activity
