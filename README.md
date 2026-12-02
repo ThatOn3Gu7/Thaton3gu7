@@ -73,7 +73,7 @@ Most of my projects focus on practical software for **Android, Termux, and Linux
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/github-stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/github-stats-light.svg" />
-    <img alt="GitHub statistics visualized as a vinyl record: 1,464 contributions in the last year, contribution streaks, language-inspired grooves, and a tracklist of public repositories." src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/github-stats-dark.svg" width="100%" />
+    <img alt="GitHub statistics shown as a vinyl record: 1,464 contributions in the last 365 days, contribution streaks, authored commits, stars, followers, and a tracklist of public repositories." src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/github-stats-dark.svg" width="100%" />
   </picture>
 </p>
 
