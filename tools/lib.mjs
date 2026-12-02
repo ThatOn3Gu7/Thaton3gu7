@@ -99,7 +99,7 @@ ${body}
 }
 
 export const grainOverlay = (w, h, t, op) =>
-  `<rect width="${w}" height="${h}" filter="url(#grain)" opacity="${op ?? t.grainO * 0.5}"/>`;
+  `<rect width="${w}" height="${h}" filter="url(#grain)" opacity="${op != null ? op : t.grainO * 0.5}"/>`;
 
 // A little equalizer: n bars, each animating at its own pace.
 export function equalizer(x, y, n, color, { bw = 3, gap = 3, h = 16, seed = 3 } = {}) {
