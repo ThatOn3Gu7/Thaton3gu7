@@ -1,0 +1,94 @@
+# Keeps the numbers in assets/github-stats-{dark,light}.svg fresh.
+# Only the data inside the existing artwork changes (see tools/update-stats.mjs);
+# the artwork itself is never regenerated.
+name: Update GitHub stats artwork
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours (off the top of the hour to avoid queue spikes)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Fetch, render and validate, but do not commit"
+        type: boolean
+        default: false
+      force:
+        description: "Accept a large drop in numbers (e.g. after hiding private contributions)"
+        type: boolean
+        default: false
+
+# Least privilege by default; the job below only adds what it needs.
+permissions:
+  contents: read
+
+# Never run two updates at once; queue instead of cancelling a run mid-commit.
+concurrency:
+  group: update-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # commit the two SVGs
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Self-test the updater (offline)
+        run: node tools/test-stats.mjs
+
+      - name: Fetch data, render and validate both SVGs
+        id: stats
+        env:
+          # Optional repository secret; falls back to the built-in token, which is
+          # enough for public profile data. The token never leaves this step's env.
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          STATS_LOGIN: ${{ github.repository_owner }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          args=()
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          node tools/update-stats.mjs "${args[@]}"
+
+      - name: Commit the artwork if it changed
+        if: steps.stats.outputs.changed == 'true'
+        env:
+          TODAY: ${{ steps.stats.outputs.today }}
+          SUMMARY: ${{ steps.stats.outputs.summary }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          allowed=("assets/github-stats-dark.svg" "assets/github-stats-light.svg")
+
+          # Refuse to commit anything outside the allow-list.
+          unexpected="$(git status --porcelain --untracked-files=all | awk '{print $2}' | grep -v -x -F -e "${allowed[0]}" -e "${allowed[1]}" || true)"
+          if [ -n "$unexpected" ]; then
+            echo "::error::Unexpected changes outside the allow-list:"; echo "$unexpected"; exit 1
+          fi
+
+          git add -- "${allowed[@]}"
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(stats): refresh GitHub stats artwork ($TODAY)" -m "$SUMMARY"
+
+          # Pushed with GITHUB_TOKEN, which by design does not trigger further
+          # workflow runs, so this commit cannot start an update loop.
+          for attempt in 1 2 3; do
+            if git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
+              echo "Pushed $(git rev-parse --short HEAD) to $BRANCH"; exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying"; sleep $((attempt * 5))
+          done
+          echo "::error::Could not push the updated artwork"; exit 1
