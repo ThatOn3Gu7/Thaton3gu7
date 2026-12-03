@@ -1,6 +1,7 @@
 // Generates every profile SVG into ../assets. Run: node tools/build.mjs [name…]
 // assets/github-stats-dark.svg and assets/github-stats-light.svg are NEVER touched:
 // they are not produced here and the writer below refuses to write to them.
+// (Their numbers are refreshed separately by tools/update-stats.mjs.)
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
