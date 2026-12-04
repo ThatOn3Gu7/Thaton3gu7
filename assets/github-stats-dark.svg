@@ -33,11 +33,11 @@ text{font-family:ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'De
 <g clip-path="url(#ringClip)"><g class="sheen" opacity=".9"><path d="M276 296L205.7 68.6A238 238 0 0 1 346.3 68.6Z" fill="url(#sheenA)" transform="rotate(0 276 296)"/><path d="M276 296L346.3 523.4A238 238 0 0 1 205.7 523.4Z" fill="url(#sheenA)"/></g></g>
 <circle cx="276" cy="296" r="84" fill="#1a1d26"/>
 <g fill="none" stroke-width="13">
-<path d="M277.3 221A75 75 0 0 1 304.3 365.5" stroke="#A97BFF"/>
-<path d="M301.8 366.4A75 75 0 0 1 204.4 273.8" stroke="#00ADD8"/>
-<path d="M205.2 271.3A75 75 0 0 1 243.5 228.4" stroke="#89E051"/>
-<path d="M245.9 227.3A75 75 0 0 1 256.7 223.5" stroke="#F1E05A"/>
-<path d="M259.3 222.9A75 75 0 0 1 274.7 221" stroke="#6e7681"/>
+<path d="M277.3 221A75 75 0 0 1 302.4 366.2" stroke="#A97BFF"/>
+<path d="M300 367.1A75 75 0 0 1 204.6 273.1" stroke="#00ADD8"/>
+<path d="M205.4 270.6A75 75 0 0 1 243.8 228.3" stroke="#89E051"/>
+<path d="M246.1 227.2A75 75 0 0 1 256.9 223.5" stroke="#F1E05A"/>
+<path d="M259.4 222.9A75 75 0 0 1 274.7 221" stroke="#6e7681"/>
 </g>
 <circle cx="276" cy="296" r="67" fill="#ece3cc"/>
 <circle cx="276" cy="296" r="65.5" fill="none" stroke="#b8ab88" stroke-width=".8"/>
@@ -62,7 +62,7 @@ text{font-family:ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, 'De
 <text x="22" y="566" font-size="12" fill="#9198a1">one turn per month · outer edge Dec 5, 2025 → needle: today</text>
 <text x="22" y="584" font-size="12" fill="#9198a1">the wobble is the day's contributions · label ring is language mix</text>
 <circle cx="26.5" cy="606" r="4.5" fill="#A97BFF"/>
-<text x="36" y="610" font-size="12.5" fill="#e6edf3">Kotlin 44%</text>
+<text x="36" y="610" font-size="12.5" fill="#e6edf3">Kotlin 45%</text>
 <circle cx="130.5" cy="606" r="4.5" fill="#00ADD8"/>
 <text x="140" y="610" font-size="12.5" fill="#e6edf3">Go 36%</text>
 <circle cx="204.1" cy="606" r="4.5" fill="#89E051"/>
