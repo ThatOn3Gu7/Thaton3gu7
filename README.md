@@ -157,37 +157,29 @@
   <img alt="Section 06 — Links: At the counter" src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/sec-connect-dark.svg" width="100%" />
 </picture>
 </p>
-<table align="center" width="100%">
-  <tr>
-    <td width="33%" valign="top">
+<p align="center">
 <a href="https://github.com/ThatOn3Gu7">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-follow-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-follow-light.svg" />
-  <img alt="Follow @ThatOn3Gu7 on GitHub" src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-follow-dark.svg" width="100%" />
+  <img alt="Follow @ThatOn3Gu7 on GitHub" src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-follow-dark.svg" width="32%" />
 </picture>
 </a>
-    </td>
-    <td width="33%" valign="top">
 <a href="https://github.com/ThatOn3Gu7?tab=repositories">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-repos-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-repos-light.svg" />
-  <img alt="Browse every public repository" src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-repos-dark.svg" width="100%" />
+  <img alt="Browse every public repository" src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-repos-dark.svg" width="32%" />
 </picture>
 </a>
-    </td>
-    <td width="33%" valign="top">
 <a href="https://github.com/ThatOn3Gu7/Nazo">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-nazo-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-nazo-light.svg" />
-  <img alt="Try Nazo, the anime quiz for Android" src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-nazo-dark.svg" width="100%" />
+  <img alt="Try Nazo, the anime quiz for Android" src="https://raw.githubusercontent.com/ThatOn3Gu7/Thaton3gu7/main/assets/link-nazo-dark.svg" width="32%" />
 </picture>
 </a>
-    </td>
-  </tr>
-</table>
+</p>
 
 <p align="center">
 <picture>
