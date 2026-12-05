@@ -1,71 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 232" width="490" height="232" role="img" aria-labelledby="t d">
-<title id="t">UtilityKit (archived)</title>
-<desc id="d">UtilityKit, archived project: Modular Bash toolkit for developer automation — cache cleaning, system maintenance, file management &amp; more. Tech: Bash, Termux, macOS, MIT.</desc>
-<defs>
-<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0.925  0 0 0 0 0.890  0 0 0 0 0.800  1.5 0 0 0 -.62"/></filter>
-<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
-<filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.6"/></filter>
-<filter id="drop" x="-30%" y="-30%" width="170%" height="170%"><feGaussianBlur stdDeviation="7"/></filter>
-<linearGradient id="aBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c1608"/><stop offset="1" stop-color="#3a5a1c"/></linearGradient><clipPath id="sleeveClip"><rect x="0" y="0" width="160" height="160" rx="6"/></clipPath>
-<radialGradient id="glow" cx="80" cy="100" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a3d977" stop-opacity="0.14"/><stop offset="1" stop-color="#a3d977" stop-opacity="0"/></radialGradient><style>
-@keyframes hopA{0%,18%{transform:translateY(0)}22%,42%{transform:translateY(14px)}46%,66%{transform:translateY(28px)}70%,90%{transform:translateY(14px)}100%{transform:translateY(0)}}
-@keyframes hopB{0%,38%{opacity:0}46%,92%{opacity:1}100%{opacity:0}}
-@keyframes shake{0%,55%,100%{transform:rotate(0)}60%{transform:rotate(-9deg)}65%{transform:rotate(9deg)}70%{transform:rotate(-7deg)}75%{transform:rotate(6deg)}80%{transform:rotate(-3deg)}85%{transform:rotate(0)}}
-@keyframes beam{0%,55%,100%{opacity:.1}60%,82%{opacity:.9}}
-@keyframes load{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.75);opacity:0}}
-.pulse{animation:pulse 2.6s ease-out infinite}
-@keyframes grow{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
-.hopA{animation:hopA 9s steps(1,end) infinite;animation-timing-function:ease-in-out}.hopB{animation:hopB 9s ease-in-out infinite}
-.shake{animation:shake 4.6s ease-in-out infinite}.beam{animation:beam 4.6s ease-in-out infinite}
-.load{transform-box:fill-box;transform-origin:0 50%;animation:load 5s ease-in-out infinite}
-.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow 3s ease-in-out var(--l,0s) infinite}</style>
-<clipPath id="cardClip"><rect width="490" height="232" rx="18"/></clipPath>
-</defs>
-<style>
-text{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
-.s{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif;font-style:italic}
-.sr{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif}
-.spin{animation:spin var(--d,40s) linear infinite}
-.spinr{animation:spin var(--d,40s) linear infinite reverse}
-.ping{animation:ping 2.8s ease-out infinite}
-.eq{transform-box:fill-box;transform-origin:50% 100%;animation:eq var(--d,1.2s) ease-in-out var(--l,0s) infinite alternate}
-.steam{animation:steam 5.5s ease-in-out var(--l,0s) infinite;opacity:0}
-.fade{animation:fadeUp 1.1s cubic-bezier(.2,.7,.2,1) var(--l,0s) both}
-.breathe{animation:breathe var(--d,6s) ease-in-out infinite alternate}
-.blink{animation:blink var(--d,3s) ease-in-out infinite}
-.drift{animation:drift var(--d,18s) ease-in-out infinite alternate}
-.sway{animation:sway var(--d,9s) ease-in-out infinite alternate}
-.float{animation:float var(--d,7s) ease-in-out var(--l,0s) infinite alternate}
-.dash{animation:dash var(--d,6s) linear infinite}
-.mote{animation:mote var(--d,14s) ease-in-out var(--l,0s) infinite;opacity:0}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes ping{0%{transform:scale(.5);opacity:.95}100%{transform:scale(3.4);opacity:0}}
-@keyframes eq{0%{transform:scaleY(.22)}100%{transform:scaleY(1)}}
-@keyframes steam{0%{transform:translateY(8px) scaleX(.9);opacity:0}25%{opacity:.55}100%{transform:translateY(-34px) scaleX(1.25);opacity:0}}
-@keyframes fadeUp{from{opacity:.28;transform:translateY(8px)}to{opacity:1;transform:none}}
-@keyframes breathe{from{opacity:.55}to{opacity:1}}
-@keyframes blink{0%,100%{opacity:1}46%{opacity:1}50%{opacity:.35}54%{opacity:1}72%{opacity:.7}76%{opacity:1}}
-@keyframes drift{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
-@keyframes sway{from{transform:rotate(-.7deg)}to{transform:rotate(.7deg)}}
-@keyframes float{from{transform:translateY(-3px)}to{transform:translateY(3px)}}
-@keyframes dash{to{stroke-dashoffset:-120}}
-@keyframes mote{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}80%{opacity:.5}100%{transform:translate(var(--dx,12px),-70px);opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.steam,.mote{opacity:.3!important}}
-</style>
-
-
-<g clip-path="url(#cardClip)">
-<rect width="490" height="232" fill="#0d1117"/><rect width="490" height="232" fill="url(#glow)"/>
-<g transform="translate(22 32) scale(.78)" opacity=".88"><rect x="4" y="10" width="160" height="160" rx="6" fill="rgba(0,0,0,0.55)" filter="url(#drop)"/><g clip-path="url(#sleeveClip)">
-<rect width="160" height="160" fill="url(#aBg)"/>
-<g class="float" style="--d:5s;--l:0s"><rect x="14" y="98" width="60" height="28" rx="5" fill="#a3d977" opacity="0.9"/><circle cx="23" cy="112" r="3" fill="#0f1a08" opacity=".5"/></g><g class="float" style="--d:6s;--l:-0.8s"><rect x="78" y="98" width="68" height="28" rx="5" fill="#a3d977" opacity="0.6"/><circle cx="87" cy="112" r="3" fill="#0f1a08" opacity=".5"/></g><g class="float" style="--d:7s;--l:-1.6s"><rect x="14" y="66" width="44" height="28" rx="5" fill="#a3d977" opacity="0.55"/><circle cx="23" cy="80" r="3" fill="#0f1a08" opacity=".5"/></g><g class="float" style="--d:5s;--l:-2.4000000000000004s"><rect x="62" y="66" width="84" height="28" rx="5" fill="#a3d977" opacity="0.85"/><circle cx="71" cy="80" r="3" fill="#0f1a08" opacity=".5"/></g><g class="float" style="--d:6s;--l:-3.2s"><rect x="30" y="34" width="56" height="28" rx="5" fill="#a3d977" opacity="0.8"/><circle cx="39" cy="48" r="3" fill="#0f1a08" opacity=".5"/></g><g class="float" style="--d:7s;--l:-4s"><rect x="90" y="34" width="40" height="28" rx="5" fill="#a3d977" opacity="0.5"/><circle cx="99" cy="48" r="3" fill="#0f1a08" opacity=".5"/></g><rect width="160" height="160" fill="none" stroke="rgba(255,255,255,.18)"/></g></g>
-<text x="170" y="52" font-size="12" letter-spacing="3" fill="#89E051">SIDE B · 04</text>
-<text x="168" y="86" class="s" font-size="34" fill="#e6edf3">UtilityKit</text>
-<text x="170" y="112" class="sr" font-size="14.5" fill="#9198a1">Modular Bash toolkit for developer</text><text x="170" y="132" class="sr" font-size="14.5" fill="#9198a1">automation — cache cleaning, system</text><text x="170" y="152" class="sr" font-size="14.5" fill="#9198a1">maintenance, file management &amp; more.</text>
-<rect x="170" y="188" width="63" height="24" rx="12" fill="rgba(255,255,255,0.045)" stroke="#3d444d"/><circle cx="184" cy="200" r="4" fill="#89E051"/><text x="195" y="204" font-size="12" fill="#9198a1">Bash</text><rect x="240" y="188" width="66" height="24" rx="12" fill="rgba(255,255,255,0.045)" stroke="#3d444d"/><text x="251" y="204" font-size="12" fill="#9198a1">Termux</text><rect x="313" y="188" width="59" height="24" rx="12" fill="rgba(255,255,255,0.045)" stroke="#3d444d"/><text x="324" y="204" font-size="12" fill="#9198a1">macOS</text><rect x="379" y="188" width="44" height="24" rx="12" fill="rgba(255,255,255,0.045)" stroke="#3d444d"/><text x="390" y="204" font-size="12" fill="#9198a1">MIT</text>
-<g transform="translate(410 38) rotate(-7)"><rect x="-44" y="-13" width="88" height="26" rx="4" fill="none" stroke="#f2b25c" stroke-width="1.8" opacity=".9"/><rect x="-40" y="-9" width="80" height="18" rx="2" fill="none" stroke="#f2b25c" stroke-width=".7" opacity=".7"/><text y="4.5" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#f2b25c">ARCHIVED</text></g>
-<rect width="490" height="232" filter="url(#grain)" opacity="0.16"/>
-<rect x=".5" y=".5" width="489" height="231" rx="17.5" fill="none" stroke="rgba(255,255,255,0.09)"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 232" width="490" height="232" role="img" aria-labelledby="utilitykit-dark-title utilitykit-dark-desc">
+  <title id="utilitykit-dark-title">UtilityKit (archived)</title>
+  <desc id="utilitykit-dark-desc">UtilityKit, archived project: Modular Bash toolkit for developer automation — cache cleaning, system maintenance, file management &amp; more. Tech: Bash, Termux, macOS, MIT. A sage-green sleeve shows six modular blocks with terminal, folder and utility symbols, moving subtly without touching. A prominent amber Archived stamp identifies the project status.</desc>
+  <defs>
+    <clipPath id="utilitykit-dark-card"><rect width="490" height="232" rx="18"/></clipPath>
+    <clipPath id="utilitykit-dark-sleeve"><rect width="160" height="160" rx="6"/></clipPath>
+<clipPath id="utilitykit-dark-progress-1"><rect x="42" y="98" width="52" height="5" rx="2.5"/></clipPath><clipPath id="utilitykit-dark-progress-2"><rect x="42" y="128" width="92" height="5" rx="2.5"/></clipPath>
+    <linearGradient id="utilitykit-dark-cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b0c"/><stop offset=".5" stop-color="#304521"/><stop offset="1" stop-color="#5c7737"/></linearGradient>
+    <radialGradient id="utilitykit-dark-glow" cx="80" cy="100" r="300" gradientUnits="userSpaceOnUse"><stop stop-color="#a3d977" stop-opacity=".13"/><stop offset="1" stop-color="#a3d977" stop-opacity="0"/></radialGradient>
+    <filter id="utilitykit-dark-shadow" x="-20%" y="-20%" width="150%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <style>
+    text { font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace }
+    .utilitykit-dark-italic { font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif; font-style:italic }
+    .utilitykit-dark-serif { font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif }
+    .utilitykit-dark-enter { animation:utilitykit-dark-enter .9s cubic-bezier(.2,.7,.2,1) both }
+    .utilitykit-dark-copy { animation-delay:.1s }
+    .utilitykit-dark-module { animation:utilitykit-dark-float 9s ease-in-out infinite }
+    @keyframes utilitykit-dark-enter { from { opacity:0; transform:translateY(5px) } to { opacity:1; transform:translateY(0) } }
+    @keyframes utilitykit-dark-float { 0%,100% { transform:translateY(-.7px) } 50% { transform:translateY(.7px) } }
+    @media (prefers-reduced-motion:reduce) {
+      .utilitykit-dark-enter,.utilitykit-dark-module { animation:none!important }
+    }
+  </style>
+  <g clip-path="url(#utilitykit-dark-card)">
+    <rect width="490" height="232" fill="#0d1117"/><rect width="490" height="232" fill="url(#utilitykit-dark-glow)"/>
+    <g class="utilitykit-dark-enter">
+      <g transform="translate(22 32) scale(.78)">
+        <rect x="4" y="7" width="160" height="160" rx="6" fill="#000000" opacity=".65" filter="url(#utilitykit-dark-shadow)"/>
+        <g clip-path="url(#utilitykit-dark-sleeve)">
+          <rect width="160" height="160" fill="url(#utilitykit-dark-cover)"/>
+          <text x="14" y="22" font-size="7.5" letter-spacing="1.6" fill="#dae9c3" opacity=".8">MODULES</text>
+          <g transform="translate(30 34)"><g class="utilitykit-dark-module" style="animation-duration:8.0s;animation-delay:-0.0s">
+            <rect y="1" width="56" height="28" rx="4" fill="#061007" opacity=".2"/>
+            <rect width="56" height="28" rx="4" fill="#b0d58e" fill-opacity="0.72" stroke="#daebbc" stroke-opacity=".35" stroke-width=".65"/>
+            <g transform="translate(12 14)" color="#243717" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-4-3L-1 0-4 3M1 4H5"/></g>
+            <path d="M24 11H49M24 16H41" stroke="#243717" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round"/>
+          </g></g><g transform="translate(90 34)"><g class="utilitykit-dark-module" style="animation-duration:8.7s;animation-delay:-1.1s">
+            <rect y="1" width="40" height="28" rx="4" fill="#061007" opacity=".2"/>
+            <rect width="40" height="28" rx="4" fill="#b0d58e" fill-opacity="0.48" stroke="#daebbc" stroke-opacity=".35" stroke-width=".65"/>
+            <g transform="translate(12 14)" color="#243717" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-5-2V-4H-1L1-2H5V4H-5Z"/></g>
+            <path d="M24 11H33M24 16H26" stroke="#243717" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round"/>
+          </g></g><g transform="translate(14 66)"><g class="utilitykit-dark-module" style="animation-duration:9.4s;animation-delay:-2.2s">
+            <rect y="1" width="44" height="28" rx="4" fill="#061007" opacity=".2"/>
+            <rect width="44" height="28" rx="4" fill="#b0d58e" fill-opacity="0.5" stroke="#daebbc" stroke-opacity=".35" stroke-width=".65"/>
+            <g transform="translate(12 14)" color="#243717" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-4-3H4M-4 0H4M-4 3H4"/><circle cx="-1" cy="-3" r="1" fill="currentColor"/><circle cx="2" cy="0" r="1" fill="currentColor"/></g>
+            <path d="M24 11H37M24 16H29" stroke="#243717" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round"/>
+          </g></g><g transform="translate(62 66)"><g class="utilitykit-dark-module" style="animation-duration:10.1s;animation-delay:-3.3s">
+            <rect y="1" width="84" height="28" rx="4" fill="#061007" opacity=".2"/>
+            <rect width="84" height="28" rx="4" fill="#b0d58e" fill-opacity="0.78" stroke="#daebbc" stroke-opacity=".35" stroke-width=".65"/>
+            <g transform="translate(12 14)" color="#243717" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-4-3V3H2M-2-5H4V1M-1 0L4-5"/></g>
+            <path d="M24 11H77M24 16H69" stroke="#243717" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round"/>
+          </g></g><g transform="translate(14 98)"><g class="utilitykit-dark-module" style="animation-duration:10.8s;animation-delay:-4.4s">
+            <rect y="1" width="60" height="28" rx="4" fill="#061007" opacity=".2"/>
+            <rect width="60" height="28" rx="4" fill="#b0d58e" fill-opacity="0.85" stroke="#daebbc" stroke-opacity=".35" stroke-width=".65"/>
+            <g transform="translate(12 14)" color="#243717" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-4-2H4L3 5H-3ZM-5-4H5M-2-4V-5H2V-4"/></g>
+            <path d="M24 11H53M24 16H45" stroke="#243717" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round"/>
+          </g></g><g transform="translate(78 98)"><g class="utilitykit-dark-module" style="animation-duration:11.5s;animation-delay:-5.5s">
+            <rect y="1" width="68" height="28" rx="4" fill="#061007" opacity=".2"/>
+            <rect width="68" height="28" rx="4" fill="#b0d58e" fill-opacity="0.58" stroke="#daebbc" stroke-opacity=".35" stroke-width=".65"/>
+            <g transform="translate(12 14)" color="#243717" stroke="currentColor" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-4-3H4V3H-4ZM-2-5V-3M2-5V-3M-2 3V5M2 3V5M-6-1H-4M4 1H6"/></g>
+            <path d="M24 11H61M24 16H53" stroke="#243717" stroke-opacity=".4" stroke-width="1.4" stroke-linecap="round"/>
+          </g></g>
+          <path d="M14 136H146" stroke="#dae9c3" stroke-opacity=".18" stroke-width=".6"/>
+          <text x="80" y="153" text-anchor="middle" font-size="8.5" letter-spacing="2" fill="#e5ebcf" opacity=".9">UTILITYKIT</text>
+          <path d="M1 1H159" stroke="#d8edc9" stroke-opacity=".3"/>
+          <path d="M1 1V159" stroke="#d8edc9" stroke-opacity=".15"/>
+          <path d="M3 1V159" stroke="#07130a" stroke-opacity=".3"/>
+        </g>
+        <rect x=".5" y=".5" width="159" height="159" rx="5.5" fill="none" stroke="#d8edc9" stroke-opacity=".2"/>
+      </g>
+    </g>
+    <g class="utilitykit-dark-enter utilitykit-dark-copy">
+      <text x="170" y="52" font-size="12" letter-spacing="3" fill="#b0d58e">SIDE B · 04</text>
+      <text x="168" y="86" class="utilitykit-dark-italic" font-size="34" fill="#e6edf3">UtilityKit</text>
+      <text x="170" y="112" class="utilitykit-dark-serif" font-size="14.5" fill="#a1a8b1">Modular Bash toolkit for developer</text>
+      <text x="170" y="132" class="utilitykit-dark-serif" font-size="14.5" fill="#a1a8b1">automation — cache cleaning, system</text>
+      <text x="170" y="152" class="utilitykit-dark-serif" font-size="14.5" fill="#a1a8b1">maintenance, file management &amp; more.</text>
+      <g transform="translate(170 188)"><rect width="63" height="24" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#3d444d"/><circle cx="14" cy="12" r="3.3" fill="#a3d977"/><text x="25" y="16" font-size="12" fill="#a1a8b1">Bash</text></g><g transform="translate(240 188)"><rect width="66" height="24" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#3d444d"/><text x="11" y="16" font-size="12" fill="#a1a8b1">Termux</text></g><g transform="translate(313 188)"><rect width="59" height="24" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#3d444d"/><text x="11" y="16" font-size="12" fill="#a1a8b1">macOS</text></g><g transform="translate(379 188)"><rect width="44" height="24" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#3d444d"/><text x="11" y="16" font-size="12" fill="#a1a8b1">MIT</text></g>
+    </g>
+    <g transform="translate(410 38) rotate(-7)" aria-label="Archived">
+      <rect x="-45" y="-13" width="90" height="26" rx="4" fill="#f2b25c" fill-opacity=".055" stroke="#f2b25c" stroke-width="1.4"/>
+      <rect x="-41" y="-9" width="82" height="18" rx="2" fill="none" stroke="#f2b25c" stroke-width=".55" stroke-opacity=".6"/>
+      <text y="4" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="1.9" fill="#f2b25c">ARCHIVED</text>
+    </g>
+    <rect x=".5" y=".5" width="489" height="231" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+  </g>
 </svg>

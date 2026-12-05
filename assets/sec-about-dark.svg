@@ -1,66 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-labelledby="t d">
-<title id="t">01 · ABOUT — Liner notes</title>
-<desc id="d">Section heading with an animated coffee cup: About — Liner notes.</desc>
-<defs>
-<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 0.925  0 0 0 0 0.890  0 0 0 0 0.800  1.5 0 0 0 -.62"/></filter>
-<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>
-<filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.6"/></filter>
-<filter id="drop" x="-30%" y="-30%" width="170%" height="170%"><feGaussianBlur stdDeviation="7"/></filter>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-labelledby="ln01-title ln01-desc">
+  <title id="ln01-title">01 · ABOUT — Liner notes</title>
+  <desc id="ln01-desc">A warm coffee cup with rising steam, the heading Liner notes, and a gently flowing audio waveform beneath Track 01 / 06. Transparent background, designed for a dark GitHub profile.</desc>
+  <defs>
+    <linearGradient id="ln01-wave-fade" x1="0" y1="0" x2="414" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="white" stop-opacity="0"/>
+      <stop offset=".14" stop-color="white"/>
+      <stop offset=".83" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="ln01-wave-mask" x="0" y="-22" width="414" height="44" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" style="mask-type:luminance">
+      <rect y="-22" width="414" height="44" fill="url(#ln01-wave-fade)"/>
+    </mask>
+    <linearGradient id="ln01-cup" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4ecd9"/><stop offset="1" stop-color="#d8c9a8"/>
+    </linearGradient>
+    <linearGradient id="ln01-coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#281b16"/><stop offset="1" stop-color="#70482d"/>
+    </linearGradient>
+    <linearGradient id="ln01-glint" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f2b25c" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#f2b25c" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#f2b25c" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ln01-rule-clip"><rect x="124" y="106" width="860" height="4" rx="2"/></clipPath>
+    <path id="ln01-wave" d="M0 0.000L2 4.552L4 8.051L6 9.885L8 10.056L10 9.071L12 7.625L14 6.248L16 5.120L18 4.104L20 2.961L22 1.564L24 0.000L26 -1.494L28 -2.707L30 -3.592L32 -4.298L34 -5.044L36 -5.935L38 -6.832L40 -7.354L42 -7.049L44 -5.622L46 -3.127L48 -0.000L50 3.083L52 5.463L54 6.747L56 6.927L58 6.326L60 5.396L62 4.496L64 3.750L66 3.063L68 2.251L70 1.211L72 0.000L74 -1.195L76 -2.193L78 -2.940L80 -3.542L82 -4.170L84 -4.901L86 -5.609L88 -5.974L90 -5.637L92 -4.403L94 -2.386L96 -0.000L98 2.200L100 3.744L102 4.425L104 4.333L106 3.765L108 3.051L110 2.415L112 1.916L114 1.493L116 1.052L118 0.545L120 0.000L122 -0.515L124 -0.939L126 -1.269L128 -1.562L130 -1.905L132 -2.353L134 -2.867L136 -3.290L138 -3.379L140 -2.898L142 -1.737L144 -0.000L146 1.991L148 3.797L150 5.036L152 5.538L154 5.400L156 4.904L158 4.335L160 3.826L162 3.296L164 2.549L166 1.438L168 0.000L170 -1.554L172 -2.974L174 -4.155L176 -5.210L178 -6.376L180 -7.787L182 -9.255L184 -10.235L186 -10.027L188 -8.131L190 -4.576L192 -0.000"/>
+  </defs>
+  <style>
+    text { font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace }
+    .ln01-serif { font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif; font-style:italic }
+    .ln01-enter { animation:ln01-enter .9s cubic-bezier(.2,.7,.2,1) both }
+    .ln01-copy { animation-delay:.1s }
+    .ln01-wave-front { animation:ln01-flow 9.6s linear infinite }
+    .ln01-wave-back { animation:ln01-flow 14.4s linear infinite reverse }
+    .ln01-steam { opacity:0; animation:ln01-steam 5.4s ease-in-out infinite }
+    .ln01-steam-b { animation-delay:-1.8s }
+    .ln01-steam-c { animation-delay:-3.6s }
+    .ln01-glint { animation:ln01-glint 9s ease-in-out infinite }
+    @keyframes ln01-flow { to { transform:translateX(-192px) } }
+    @keyframes ln01-steam {
+      0% { opacity:0; transform:translate(0,6px) }
+      22% { opacity:.5 }
+      65% { opacity:.23 }
+      100% { opacity:0; transform:translate(4px,-19px) }
+    }
+    @keyframes ln01-enter { from { opacity:0; transform:translateY(5px) } to { opacity:1; transform:translateY(0) } }
+    @keyframes ln01-glint {
+      0%,12% { transform:translateX(-180px); opacity:0 }
+      17% { opacity:.85 }
+      72% { opacity:.85 }
+      80%,100% { transform:translateX(860px); opacity:0 }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .ln01-enter,.ln01-wave-front,.ln01-wave-back,.ln01-steam,.ln01-glint { animation:none!important }
+      .ln01-steam { opacity:.25 }
+      .ln01-glint { opacity:0 }
+    }
+  </style>
 
-<linearGradient id="wf" x1="600" y1="0" x2="984" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<mask id="wfm"><rect x="560" y="0" width="440" height="120" fill="url(#wf)"/></mask>
-<linearGradient id="glint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2b25c" stop-opacity="0"/><stop offset=".5" stop-color="#f2b25c"/><stop offset="1" stop-color="#f2b25c" stop-opacity="0"/></linearGradient>
-<style>@keyframes scroll{to{transform:translateX(-48px)}}@keyframes glint{from{transform:translateX(-160px)}to{transform:translateX(700px)}}.scroll{animation:scroll 2.4s linear infinite}.glint{animation:glint 7s ease-in-out infinite}</style>
-<clipPath id="cardClip"><rect width="1000" height="120" rx="18"/></clipPath>
-</defs>
-<style>
-text{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
-.s{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif;font-style:italic}
-.sr{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman',serif}
-.spin{animation:spin var(--d,40s) linear infinite}
-.spinr{animation:spin var(--d,40s) linear infinite reverse}
-.ping{animation:ping 2.8s ease-out infinite}
-.eq{transform-box:fill-box;transform-origin:50% 100%;animation:eq var(--d,1.2s) ease-in-out var(--l,0s) infinite alternate}
-.steam{animation:steam 5.5s ease-in-out var(--l,0s) infinite;opacity:0}
-.fade{animation:fadeUp 1.1s cubic-bezier(.2,.7,.2,1) var(--l,0s) both}
-.breathe{animation:breathe var(--d,6s) ease-in-out infinite alternate}
-.blink{animation:blink var(--d,3s) ease-in-out infinite}
-.drift{animation:drift var(--d,18s) ease-in-out infinite alternate}
-.sway{animation:sway var(--d,9s) ease-in-out infinite alternate}
-.float{animation:float var(--d,7s) ease-in-out var(--l,0s) infinite alternate}
-.dash{animation:dash var(--d,6s) linear infinite}
-.mote{animation:mote var(--d,14s) ease-in-out var(--l,0s) infinite;opacity:0}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes ping{0%{transform:scale(.5);opacity:.95}100%{transform:scale(3.4);opacity:0}}
-@keyframes eq{0%{transform:scaleY(.22)}100%{transform:scaleY(1)}}
-@keyframes steam{0%{transform:translateY(8px) scaleX(.9);opacity:0}25%{opacity:.55}100%{transform:translateY(-34px) scaleX(1.25);opacity:0}}
-@keyframes fadeUp{from{opacity:.28;transform:translateY(8px)}to{opacity:1;transform:none}}
-@keyframes breathe{from{opacity:.55}to{opacity:1}}
-@keyframes blink{0%,100%{opacity:1}46%{opacity:1}50%{opacity:.35}54%{opacity:1}72%{opacity:.7}76%{opacity:1}}
-@keyframes drift{from{transform:translateX(-26px)}to{transform:translateX(26px)}}
-@keyframes sway{from{transform:rotate(-.7deg)}to{transform:rotate(.7deg)}}
-@keyframes float{from{transform:translateY(-3px)}to{transform:translateY(3px)}}
-@keyframes dash{to{stroke-dashoffset:-120}}
-@keyframes mote{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}80%{opacity:.5}100%{transform:translate(var(--dx,12px),-70px);opacity:0}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.steam,.mote{opacity:.3!important}}
-</style>
+  <!-- A small ceramic cup; only the steam moves. -->
+  <g class="ln01-enter">
+    <g transform="translate(54 58)">
+      <circle r="44" fill="#f2b25c" opacity=".075"/>
+      <ellipse cy="27" rx="30" ry="5.5" fill="#0d1117" opacity=".22"/>
+      <ellipse cy="25" rx="30" ry="6" fill="#e5d9bf" stroke="#b8ab88"/>
+      <ellipse cy="25" rx="22" ry="3" fill="none" stroke="#b8ab88" opacity=".45"/>
+      <path d="M19-2h7a8 8 0 0 1 0 17h-8" fill="none" stroke="#b8ab88" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-22-6H20V9C20 20 11 26-1 26S-22 20-22 9Z" fill="url(#ln01-cup)" stroke="#b8ab88"/>
+      <path d="M-17 0V9c0 5 2 8 5 10" fill="none" stroke="#fff9eb" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+      <ellipse cx="-1" cy="-6" rx="21" ry="4.5" fill="url(#ln01-coffee)" stroke="#c4b391" stroke-width=".8"/>
+      <path d="M-15-7c6-2 15-2 23-.5" fill="none" stroke="#cb9660" stroke-width=".8" stroke-linecap="round" opacity=".6"/>
+      <path d="M-12 12C-8 17 4 17 8 12" fill="none" stroke="#ab9874" stroke-width="1.2" stroke-linecap="round" opacity=".65"/>
+      <g stroke="#edbd7d" fill="none" stroke-width="2" stroke-linecap="round">
+        <path class="ln01-steam" d="M-10-14c-6-7 5-11 0-19"/>
+        <path class="ln01-steam ln01-steam-b" d="M2-14c-6-7 5-11 0-19"/>
+        <path class="ln01-steam ln01-steam-c" d="M13-14c-6-7 5-11 0-19"/>
+      </g>
+    </g>
+  </g>
 
+  <g class="ln01-enter ln01-copy">
+    <text x="124" y="42" font-size="13" letter-spacing="3" fill="#56e39f">01 · ABOUT</text>
+    <text x="122" y="90" class="ln01-serif" font-size="44" fill="#e6edf3">Liner notes</text>
+  </g>
+  <text x="984" y="38" font-size="11.5" letter-spacing="2.4" fill="#8b949e" text-anchor="end">TRACK 01 / 06</text>
 
-<g class="fade" style="--l:.05s"><g transform="translate(54 58)"><circle r="44" fill="rgb(242,178,92)" opacity="0.09"/>
-<ellipse cx="0" cy="25" rx="30" ry="6" fill="#ece3cc" stroke="#b8ab88"/>
-<path d="M20 -2h6a8 8 0 0 1 0 17h-8" fill="none" stroke="#b8ab88" stroke-width="4" stroke-linecap="round"/>
-<path d="M-22 -6H20V9C20 20 11 26 -1 26S-22 20 -22 9Z" fill="#ece3cc" stroke="#b8ab88"/>
-<ellipse cx="-1" cy="-6" rx="21" ry="4.5" fill="#4a2b17"/>
-<path d="M-12 12C-8 17 4 17 8 12" fill="none" stroke="#b8ab88" stroke-width="1.2" stroke-linecap="round" opacity=".7"/>
-<g stroke="#f2b25c" fill="none" stroke-width="2.6" stroke-linecap="round">
-<path class="steam" style="--l:0s" d="M-9 -14c-5 -7 5 -11 0 -19"/><path class="steam" style="--l:-1.8s" d="M3 -14c-5 -7 5 -11 0 -19"/><path class="steam" style="--l:-3.6s" d="M14 -14c-5 -7 5 -11 0 -19"/></g></g></g>
-<g class="fade" style="--l:.15s">
-<text x="124" y="42" font-size="13" letter-spacing="3" fill="#56e39f">01 · ABOUT</text>
-<text x="122" y="90" class="s" font-size="44" fill="#e6edf3">Liner notes</text>
-</g>
-<text x="984" y="38" font-size="11.5" letter-spacing="2.4" fill="#6e7681" text-anchor="end">TRACK 01 / 06</text>
-<g mask="url(#wfm)" transform="translate(0 66)"><g class="scroll"><path d="M552 0L554 0.4L556 0.7L558 0.8L560 0.9L562 0.9L564 0.9L566 0.9L568 1L570 1L572 0.8L574 0.5L576 0L578 -0.7L580 -1.7L582 -2.8L584 -3.9L586 -4.9L588 -5.6L590 -5.9L592 -5.8L594 -5.1L596 -3.8L598 -2.1L600 0L602 2.2L604 4.4L606 6.3L608 7.8L610 8.7L612 8.9L614 8.4L616 7.3L618 5.7L620 3.8L622 1.9L624 0L626 -1.6L628 -2.9L630 -3.6L632 -4L634 -3.9L636 -3.5L638 -2.9L640 -2.2L642 -1.5L644 -0.9L646 -0.4L648 0L650 0.3L652 0.5L654 0.6L656 0.8L658 1.1L660 1.4L662 1.6L664 1.7L666 1.7L668 1.4L670 0.9L672 0L674 -1.2L676 -2.5L678 -4L680 -5.3L682 -6.5L684 -7.2L686 -7.4L688 -6.9L690 -5.9L692 -4.3L694 -2.3L696 0L698 2.3L700 4.5L702 6.3L704 7.5L706 8.1L708 8.1L710 7.4L712 6.3L714 4.8L716 3.1L718 1.5L720 0L722 -1.2L724 -2L726 -2.5L728 -2.6L730 -2.4L732 -2.1L734 -1.6L736 -1.2L738 -0.8L740 -0.5L742 -0.2L744 0L746 0.3L748 0.6L750 1L752 1.4L754 1.9L756 2.4L758 2.8L760 2.9L762 2.8L764 2.2L766 1.3L768 0L770 -1.6L772 -3.3L774 -5.1L776 -6.6L778 -7.7L780 -8.4L782 -8.3L784 -7.6L786 -6.3L788 -4.5L790 -2.3L792 0L794 2.2L796 4.2L798 5.7L800 6.7L802 7L804 6.8L806 6L808 4.9L810 3.6L812 2.3L814 1L816 0L818 -0.8L820 -1.2L822 -1.5L824 -1.5L826 -1.4L828 -1.2L830 -1L832 -0.8L834 -0.6L836 -0.5L838 -0.3L840 0L842 0.4L844 1L846 1.7L848 2.5L850 3.3L852 3.9L854 4.3L856 4.4L858 4L860 3.1L862 1.7L864 0L866 -2L868 -4L870 -5.9L872 -7.5L874 -8.5L876 -9L878 -8.7L880 -7.8L882 -6.3L884 -4.3L886 -2.2L888 0L890 2L892 3.6L894 4.8L896 5.4L898 5.5L900 5.1L902 4.4L904 3.5L906 2.5L908 1.5L910 0.6L912 0L914 -0.4L916 -0.7L918 -0.8L920 -0.9L922 -0.9L924 -0.9L926 -0.9L928 -1L930 -1L932 -0.8L934 -0.5L936 0L938 0.7L940 1.7L942 2.8L944 3.9L946 4.9L948 5.6L950 5.9L952 5.8L954 5.1L956 3.8L958 2.1L960 0L962 -2.2L964 -4.4L966 -6.3L968 -7.8L970 -8.7L972 -8.9L974 -8.4L976 -7.3L978 -5.7L980 -3.8L982 -1.9L984 0L986 1.6L988 2.9L990 3.6L992 4L994 3.9L996 3.5L998 2.9L1000 2.2L1002 1.5L1004 0.9L1006 0.4L1008 0L1010 -0.3L1012 -0.5L1014 -0.6L1016 -0.8L1018 -1.1L1020 -1.4L1022 -1.6L1024 -1.7L1026 -1.7L1028 -1.4L1030 -0.9L1032 0" fill="none" stroke="#6e7681" stroke-width="1.4" stroke-linejoin="round" opacity=".75"/></g></g>
-<path d="M124 108H984" stroke="#3d444d" stroke-width="1"/>
-<path d="M124 108H984" stroke="#3d444d" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round" opacity=".55" transform="translate(0 6)"/>
-<rect class="glint" x="124" y="106.5" width="160" height="3" rx="1.5" fill="url(#glint)"/>
+  <!-- The mask stays still. Each moving layer is tiled every 192 units. -->
+  <g transform="translate(570 71)">
+    <g mask="url(#ln01-wave-mask)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0H414" stroke="#6e7681" stroke-width=".7" opacity=".17"/>
+      <g transform="translate(0 3) scale(1 .56)" stroke="#748795" stroke-width="1.25" opacity=".25">
+        <g class="ln01-wave-back"><use href="#ln01-wave" xlink:href="#ln01-wave" x="-192"/><use href="#ln01-wave" xlink:href="#ln01-wave" x="0"/><use href="#ln01-wave" xlink:href="#ln01-wave" x="192"/><use href="#ln01-wave" xlink:href="#ln01-wave" x="384"/><use href="#ln01-wave" xlink:href="#ln01-wave" x="576"/></g>
+      </g>
+      <g stroke="#94afa4" stroke-width="1.45" opacity=".78">
+        <g class="ln01-wave-front"><use href="#ln01-wave" xlink:href="#ln01-wave" x="-192"/><use href="#ln01-wave" xlink:href="#ln01-wave" x="0"/><use href="#ln01-wave" xlink:href="#ln01-wave" x="192"/><use href="#ln01-wave" xlink:href="#ln01-wave" x="384"/><use href="#ln01-wave" xlink:href="#ln01-wave" x="576"/></g>
+      </g>
+    </g>
+  </g>
+
+  <path d="M124 108H984" stroke="#3d444d"/>
+  <path d="M124 114H984" stroke="#3d444d" stroke-width="2" stroke-dasharray="1 7" stroke-linecap="round" opacity=".5"/>
+  <g clip-path="url(#ln01-rule-clip)">
+    <rect class="ln01-glint" x="124" y="107" width="160" height="2" rx="1" fill="url(#ln01-glint)"/>
+  </g>
 </svg>

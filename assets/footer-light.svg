@@ -14,8 +14,11 @@
 <radialGradient id="warm" cx="660" cy="280" r="460" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="rgb(214,150,60)" stop-opacity="0.36"/><stop offset="1" stop-color="rgb(214,150,60)" stop-opacity="0"/></radialGradient>
 <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e5e9ef"/><stop offset=".5" stop-color="#9aa3b0"/><stop offset="1" stop-color="#d4d9e0"/></linearGradient>
 <linearGradient id="board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3828"/><stop offset="1" stop-color="#2c2018"/></linearGradient>
-<style>@keyframes swing{from{transform:rotate(-3.2deg)}to{transform:rotate(3.2deg)}}.swing{animation:swing 5.5s ease-in-out infinite alternate}
-@keyframes neon{0%,100%{opacity:1}6%{opacity:.5}8%{opacity:1}40%{opacity:1}42%{opacity:.6}44%{opacity:1}}.neon{animation:neon 6s linear infinite}</style>
+<style>@keyframes swing{from{transform:rotate(-1.2deg)}to{transform:rotate(1.2deg)}}.swing{transform-box:view-box;animation:swing 8s ease-in-out infinite alternate}
+@keyframes footerGlow{from{opacity:.28}to{opacity:.42}}.footer-glow{animation:footerGlow 8s ease-in-out infinite alternate}
+.eq{animation-duration:2.8s}
+@media(prefers-reduced-motion:reduce){.swing,.footer-glow{animation:none!important}.footer-glow{opacity:.35}}
+</style>
 <clipPath id="cardClip"><rect width="1000" height="330" rx="18"/></clipPath>
 </defs>
 <style>
@@ -72,7 +75,7 @@ text{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu 
 <circle cx="660" cy="266" r="169.5" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
 
 <!-- tonearm resting in the run-out groove -->
-<g style="transform-origin:742px 46px;--d:12s" class="sway">
+<g class="footer-arm">
 <path d="M742 46L766 20" stroke="#2b2b30" stroke-width="12" stroke-linecap="round"/>
 <path d="M742 46L672 160" stroke="#d6dae1" stroke-width="5" stroke-linecap="round"/>
 <g transform="translate(672 160) rotate(-58)"><rect x="-6" y="-7" width="30" height="14" rx="3" fill="#15161a" stroke="#6b7380"/><rect x="18" y="-4" width="5" height="8" fill="#b86f12"/></g>
@@ -85,7 +88,7 @@ text{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu 
 <rect x="812" y="68" width="136" height="116" rx="10" fill="url(#board)" stroke="rgba(255,255,255,.14)" stroke-width="1.4"/>
 <rect x="819" y="75" width="122" height="102" rx="6" fill="none" stroke="rgba(255,235,200,.22)" stroke-dasharray="3 4"/>
 <circle cx="842" cy="70" r="3.4" fill="#6b7380"/><circle cx="918" cy="70" r="3.4" fill="#6b7380"/>
-<g class="neon"><text x="880" y="122" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="5" fill="#b86f12" opacity=".35" filter="url(#soft2)">OPEN</text>
+<g><text class="footer-glow" x="880" y="122" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="5" fill="#b86f12" opacity=".35" filter="url(#soft2)">OPEN</text>
 <text x="880" y="122" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="5" fill="#ffe2ad">OPEN</text></g>
 <text x="880" y="150" text-anchor="middle" class="s" font-size="17" fill="#ece3cc">come again</text>
 <text x="880" y="168" text-anchor="middle" font-size="8.5" letter-spacing="3" fill="rgba(236,227,204,.6)">♪ SIDE B ♪</text>
@@ -100,10 +103,10 @@ text{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu 
 </g>
 <g class="fade" style="--l:.6s">
 <text x="58" y="240" class="s" font-size="21" fill="#59636e">Flip the record, stay a while.</text>
-<path d="M56 296L56 295.6L60 298.2L64 300.2L68 301.3L72 301.3L76 300.4L80 298.6L84 296.5L88 294.3L92 292.6L96 291.7L100 291.6L104 292.3L108 293.7L112 295.5L116 297.3L120 298.7L124 299.6L128 299.7L132 299.1L136 298L140 296.5L144 295L148 293.8L152 293.1L156 292.9L160 293.4L164 294.3L168 295.5L172 296.7L176 297.7L180 298.4L184 298.6L188 298.2L192 297.5L196 296.5L200 295.5L204 294.6L208 294L212 293.9L216 294.1L220 294.7L224 295.5L228 296.4L232 297.1L236 297.6L240 297.8L244 297.6L248 297.1L252 296.4L256 295.7L260 295.1L264 294.7L268 294.5L272 294.7L276 295.1L280 295.6L284 296.2L288 296.7L292 297.1L296 297.2L300 297.1L304 296.8L308 296.4L312 295.9L316 295.4L320 295.1L324 295L328 295.1L332 295.3L336 295.7L340 296.1L344 296.4L348 296.7L352 296.8L356 296.8L360 296.6L364 296.3L368 296L372 295.7L376 295.4L380 295.3L384 295.3L388 295.5L392 295.7L396 296L400 296.3L404 296.5L408 296.6L412 296.5L416 296.4L420 296.2L424 296L428 295.8L432 295.6L436 295.5L440 295.5" fill="none" stroke="#b86f12" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
-<text x="56" y="316" font-size="10.5" letter-spacing="1.8" fill="#848d97">DRAWN BY HAND IN SVG · NO JAVASCRIPT, NO TRACKERS</text>
+<path d="M56 296L60 298.5L64 300.4L68 301.4L72 301.3L76 300.2L80 298.3L84 296.2L88 294.1L92 292.4L96 291.6L100 291.6L104 292.5L108 293.9L112 295.7L116 297.5L120 298.9L124 299.6L128 299.7L132 299L136 297.8L140 296.3L144 294.8L148 293.7L152 293L156 292.9L160 293.5L164 294.4L168 295.7L172 296.9L176 297.9L180 298.5L184 298.5L188 298.1L192 297.4L196 296.4L200 295.3L204 294.5L208 294L212 293.9L216 294.2L220 294.8L224 295.6L228 296.5L232 297.2L236 297.6L240 297.8L244 297.5L248 297L252 296.3L256 295.6L260 295L264 294.7L268 294.5L272 294.7L276 295.1L280 295.7L284 296.3L288 296.8L292 297.1L296 297.2L300 297.1L304 296.8L308 296.3L312 295.8L316 295.4L320 295.1L324 295L328 295.1L332 295.4L336 295.7L340 296.1L344 296.5L348 296.7L352 296.8L356 296.8L360 296.6L364 296.3L368 295.9L372 295.6L376 295.4L380 295.3L384 295.4L388 295.5L392 295.8L396 296L400 296.3L404 296.5L408 296.6L412 296.5L416 296.4L420 296.2L424 296L428 295.8L432 295.6L436 295.5L440 295.6" fill="none" stroke="#b86f12" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+<text x="56" y="316" font-size="9.5" letter-spacing="1.4" fill="#656d76">DRAWN BY HAND IN SVG · NO JAVASCRIPT, NO TRACKERS</text>
 </g>
-<rect width="1000" height="330" filter="url(#grain)" opacity="0.14"/>
+<rect width="1000" height="330" filter="url(#grain)" opacity="0.07"/>
 <rect x=".5" y=".5" width="999" height="329" rx="17.5" fill="none" stroke="#e4dac3"/>
 </g>
 </svg>
