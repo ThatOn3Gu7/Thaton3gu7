@@ -218,12 +218,24 @@ test('rendering the artwork\'s own data reproduces it (both themes, all but groo
   }
 });
 
-test('the live assets keep the original artwork byte-for-byte outside data slots', () => {
+// The live assets are the updater's templates, and their design is allowed to
+// evolve (hand-polished CSS, moved labels, new animations...). What must hold is
+// that the updater can still refresh them: well-formed XML, every data slot found
+// exactly once, a render that validates and keeps every design line untouched,
+// and identical data in both themes. (The frozen originals in tools/fixtures/
+// keep testing the renderer's numbers; they are not a design lock.)
+test('the live assets are valid templates: the updater refreshes them and keeps their design', () => {
+  const m = buildModel(SNAP, '2026-12-02'), out = {};
   for (const t of ['dark', 'light']) {
-    const live = read(join(ROOT, 'assets', `github-stats-${t}.svg`));
-    assert.deepStrictEqual(skeleton(live), skeleton(ORIG[t]), `${t}: static artwork drifted from the original`);
-    checkXml(live);
+    const file = `assets/github-stats-${t}.svg`, live = read(join(ROOT, file));
+    const why = (e) => `${file} is no longer a valid template for tools/update-stats.mjs: ${e.message}\n` +
+      '     Design edits are fine, but the data areas (see LINE_SLOTS/BLOCKS in tools/stats-render.mjs) must stay recognisable.';
+    try { checkXml(live); classify(live); } catch (e) { assert.fail(why(e)); }
+    try { out[t] = render(live, m); validateSvg(out[t], live, m); } catch (e) { assert.fail(why(e)); }
+    assert.deepStrictEqual(skeleton(out[t]), skeleton(live), `${file}: refreshing the data changed the design`);
+    assert.strictEqual(render(out[t], m), out[t], `${file}: render is not idempotent`);
   }
+  assert.deepStrictEqual(dynamicContent(out.dark), dynamicContent(out.light), 'dark and light received different data');
 });
 
 test('render is idempotent and dark/light receive identical data', () => {
